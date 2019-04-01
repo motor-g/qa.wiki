@@ -2,7 +2,7 @@
 
 ## Task 1
 Create a set of test cases for each of these two example features.
-Take into consideration that as a consumer website we track user interactions with our websites and that the majority of our traffic comes from mobiles and tablets. 
+Take into consideration that as a consumer website we track user interactions with our websites and that a large portion of the traffic comes from mobiles and tablets. 
 Tests should include a priority.
 
 ### Example 1 - Reduced price data - Feature requirements:
